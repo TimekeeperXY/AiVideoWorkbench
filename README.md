@@ -4,6 +4,12 @@ AI Video Workbench is a local-first short video production tool. It turns a topi
 
 The current UI and workflow are designed for step-by-step short video creation: every major operation has its own page, and users must create or open a local project before entering the production flow.
 
+## Project Origin
+
+This project was inspired by MoneyPrinterTurbo. AI Video Workbench keeps the idea of an AI-assisted short video generation pipeline, while rebuilding the interaction model around local project management, step-by-step production pages, per-scene timing, and a redesigned UI.
+
+It is an independent experiment focused on workflow logic optimization and UI reconstruction, not an official MoneyPrinterTurbo release.
+
 ## Features
 
 - Local project library powered by IndexedDB
