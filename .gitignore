@@ -1,0 +1,11 @@
+node_modules/
+dist/
+storage/
+tools/
+models/
+.venv-whisper/
+.env
+.env.local
+npm-debug.log*
+__pycache__/
+*.pyc
